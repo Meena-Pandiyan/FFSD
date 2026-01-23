@@ -1,2 +1,2 @@
-Welcome to Full stack not class
+Welcome to Full stack class students
 Git basics
